@@ -2,3 +2,4 @@ budget/
 revision/
 json/
 .env
+.venv/
